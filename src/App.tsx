@@ -9,7 +9,7 @@ import './App.css'
 
 const DEFAULT_HOST = '192.168.1.155'
 const STORAGE_KEY = 'trolley.driverstation.raspberryPiIp'
-const MAX_LOG_ENTRIES = 80
+const MAX_LOG_ENTRIES = 5
 
 type PendingAction = 'checking-connection' | 'enabling' | 'disabling' | 'changing-mode' | null
 

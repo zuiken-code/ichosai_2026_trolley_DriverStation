@@ -1,0 +1,18 @@
+{
+  "name": "Trolley Driver Station",
+  "short_name": "Driver Station",
+  "description": "Desktop driver station for the trolley robot.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10131c",
+  "theme_color": "#10131c",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

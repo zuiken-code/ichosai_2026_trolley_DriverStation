@@ -1,0 +1,7 @@
+:root { color-scheme: dark; font-family: "Segoe UI", "Noto Sans", sans-serif; color: #f2f2f2; background: #151515; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+html, body, #root { min-height: 100%; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #151515; }
+button, input, select { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+::selection { color: #081014; background: #8ceeff; }

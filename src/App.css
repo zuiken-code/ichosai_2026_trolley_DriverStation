@@ -98,3 +98,31 @@
 
 @media (max-width: 760px) { .dashboard { grid-template-columns: 1fr; } .leftColumn, .rightColumn { display: flex; flex-direction: column; gap: 8px; } .panel--terminal { min-height: 520px; } .modeSummary { margin-top: 12px; } }
 @media (max-width: 680px) { .appShell { padding: 6px; } .topbar { align-items: stretch; flex-direction: column; } .topbar__meta { flex-wrap: wrap; gap: 10px; } .topbar__metaItem + .topbar__metaItem { padding-left: 10px; } .topbar__metaItem code { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .statusBadge { margin-left: auto; } .inputShell, .connectionInfo, .modeSummary { align-items: stretch; flex-direction: column; } .miniButton, .connectionPill { width: 100%; } .terminalShell { min-height: 420px; } }
+
+/* Joy-Con panel -------------------------------------------------- */
+.stack { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.panel--joycon { display: flex; flex-direction: column; gap: 10px; }
+.joyconStatus { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border: 1px solid var(--line-soft); border-radius: 3px; background: var(--surface-low); }
+.joyconStatus__dot { width: 9px; height: 9px; border-radius: 50%; background: var(--dim); flex: none; }
+.joyconStatus__text { color: var(--text); font: 700 .78rem/1.25 var(--ui); letter-spacing: .02em; }
+.joyconStatus--ok .joyconStatus__dot { background: var(--green); box-shadow: 0 0 8px var(--green); }
+.joyconStatus--active .joyconStatus__dot { background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+.joyconStatus--active .joyconStatus__text { color: var(--cyan-soft); letter-spacing: .12em; }
+.joyconStatus--warn .joyconStatus__dot { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+.joyconStatus--warn .joyconStatus__text { color: var(--amber); }
+.joyconActions { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.joyconActions__wide { width: 100%; }
+.joyconFacts { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin: 0; }
+.joyconFacts > div { min-width: 0; padding: 7px 9px; border: 1px solid var(--line-soft); border-radius: 3px; background: var(--surface-low); }
+.joyconFacts dt { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font: 700 .62rem/1.2 var(--ui); }
+.joyconFacts dd { margin: 4px 0 0; overflow: hidden; color: var(--text); text-overflow: ellipsis; white-space: nowrap; font: .74rem var(--mono); }
+.joyconReadout { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border: 1px solid var(--line-soft); border-radius: 3px; background: #161616; overflow-x: auto; }
+.joyconReadout__label { color: var(--dim); letter-spacing: .12em; font: 700 .62rem/1 var(--ui); flex: none; }
+.joyconReadout code { color: var(--cyan-soft); white-space: pre; font: .74rem var(--mono); }
+.joyconReadout--buttons code { color: var(--text); }
+.joyconSetup { padding: 11px; border: 1px solid var(--cyan); border-radius: 3px; background: rgba(0,215,255,.08); }
+.joyconSetup__title { margin: 0; color: var(--cyan-soft); text-transform: uppercase; letter-spacing: .1em; font: 800 .74rem/1 var(--display); }
+.joyconSetup__body { margin: 7px 0 0; color: var(--text); font: .8rem/1.4 var(--ui); }
+.joyconSetup__actions { display: flex; gap: 7px; margin-top: 10px; }
+.joyconSetup__actions .ghostButton { flex: 1; }
+.joyconHint { margin: 0; color: var(--dim); font: .7rem/1.4 var(--ui); }

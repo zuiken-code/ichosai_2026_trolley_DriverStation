@@ -3,6 +3,7 @@ import ApiTerminal from './components/ApiTerminal'
 import ConnectionPanel from './components/ConnectionPanel'
 import DrivePanel from './components/DrivePanel'
 import Header from './components/Header'
+import JoyConPanel from './components/JoyConPanel'
 import { buildBaseUrl, checkConnection, normalizeConnectionTarget, setEnabled, setMode } from './api/client'
 import type { ApiRequestResult, AppState, DriveMode, TerminalEntry, TerminalLine } from './types/api'
 import './App.css'
@@ -343,18 +344,22 @@ function App() {
             }}
           />
 
-          <DrivePanel
-            enabled={appState.enabled}
-            mode={appState.mode}
-            isLoading={appState.isLoading}
-            loadingLabel={busyLabel}
-            onToggleEnabled={() => {
-              void handleToggleEnabled()
-            }}
-            onModeChange={(mode) => {
-              void handleModeChange(mode)
-            }}
-          />
+          <div className="stack">
+            <DrivePanel
+              enabled={appState.enabled}
+              mode={appState.mode}
+              isLoading={appState.isLoading}
+              loadingLabel={busyLabel}
+              onToggleEnabled={() => {
+                void handleToggleEnabled()
+              }}
+              onModeChange={(mode) => {
+                void handleModeChange(mode)
+              }}
+            />
+
+            <JoyConPanel host={appState.raspberryPiIp} driveEnabled={appState.enabled} />
+          </div>
         </section>
 
         <section className="rightColumn" aria-label="API log">
